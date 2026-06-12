@@ -1,0 +1,7 @@
+.git/
+.vscode/
+__pycache__/
+*.db
+build/
+.dart_tool/
+.idea/
